@@ -236,7 +236,9 @@
                         <subnets>
                             <source>OPNsense.Kea.KeaDhcpv6</source>
                             <items>subnets.subnet6</items>
-                            <display>subnet</display>
+                            <!-- dynamic prefix subnets (26.7+) have an empty subnet; show the interface like core does -->
+                            <display>interface,subnet</display>
+                            <display_format>%s %s</display_format>
                         </subnets>
                     </Model>
                     <ValidationMessage>Select a Kea DHCPv6 subnet.</ValidationMessage>
