@@ -10,6 +10,15 @@ hook to inject DDNS parameters into kea-dhcp4.conf and kea-dhcp6.conf.
 Plugin Changelog
 ================
 
+2.9
+
+Fixed:
+* Subnet6 DDNS: DHCPv6 subnets using a dynamic prefix (OPNsense 26.7+)
+  showed up as blank entries in the Subnet dropdown and could not be
+  selected. Subnets are now labelled "<interface> <subnet>", the same
+  way core Kea shows them, so dynamic prefix subnets appear by interface
+  name.
+
 2.8
 
 Fixed:
